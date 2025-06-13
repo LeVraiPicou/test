@@ -1,0 +1,10 @@
+{% extends 'base.html.twig' %}
+{% import 'storyblok/macros/macros.html.twig' as sb %}
+
+{% block body %}
+    <div>
+        {% for block in page.content.body %}
+            {{ block|render_block }}
+        {% endfor %}
+    </div>
+{% endblock %}

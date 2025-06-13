@@ -1,0 +1,10 @@
+{# templates/blocks/grid.html.twig #}
+{% import 'storyblok/macros/macros.html.twig' as sb %}
+
+<div class="grid grid-cols-{{ block.columns|length }}" {{ storyblok_editable(block) }}>
+    {% for col in block.columns %}
+        <div class="col">
+            {{ col|render_block }}
+        </div>
+    {% endfor %}
+</div>
