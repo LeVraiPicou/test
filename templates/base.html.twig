@@ -21,9 +21,8 @@
         </script>
         <script>
             const storyblokBridge = new StoryblokBridge()
-            storyblokBridge.on("input", ({story}) => {
-                console.log(story)
-            })
+
+            storyblokBridge.on(['published','change'], () => location.reload(true))
         </script>
     </body>
 </html>

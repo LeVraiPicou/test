@@ -1,9 +1,9 @@
 {# templates/blocks/grid.html.twig #}
 {% import 'storyblok/macros/macros.html.twig' as sb %}
 
-<div class="grid grid-cols-{{ block.columns|length }}" {{ storyblok_editable(block) }}>
+<div class="flex py-8 mb-6" {{ storyblok_editable(block) }}>
     {% for col in block.columns %}
-        <div class="col">
+        <div class="flex-auto px-6">
             {{ col|render_block }}
         </div>
     {% endfor %}
